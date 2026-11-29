@@ -1,0 +1,32 @@
+﻿  CHAOS_GAME.cpp
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,91): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,91): warning C4244:         with
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,91): warning C4244:         [
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,91): warning C4244:             T=float
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,91): warning C4244:         ]
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,70): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,70): warning C4244:         with
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,70): warning C4244:         [
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,70): warning C4244:             T=float
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(108,70): warning C4244:         ]
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,89): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,89): warning C4244:         with
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,89): warning C4244:         [
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,89): warning C4244:             T=float
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,89): warning C4244:         ]
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,68): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,68): warning C4244:         with
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,68): warning C4244:         [
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,68): warning C4244:             T=float
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(120,68): warning C4244:         ]
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,102): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,102): warning C4244:         with
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,102): warning C4244:         [
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,102): warning C4244:             T=float
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,102): warning C4244:         ]
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,65): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,65): warning C4244:         with
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,65): warning C4244:         [
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,65): warning C4244:             T=float
+C:\Users\cayde\source\repos\Chaos_Game_CISP400\Chaos_Game_CISP400\CHAOS_GAME.cpp(163,65): warning C4244:         ]
+  Chaos_Game_CISP400.vcxproj -> C:\Users\cayde\source\repos\Chaos_Game_CISP400\x64\Debug\Chaos_Game_CISP400.exe
